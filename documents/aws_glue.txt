@@ -1,0 +1,21 @@
+# AWS Glue
+
+AWS Glue is a serverless data integration service provided by Amazon Web Services. It helps users discover, prepare, transform, and integrate data from different sources.
+
+AWS Glue is commonly used to build ETL pipelines. ETL stands for Extract, Transform, and Load. It extracts data from different sources, transforms the data into a required format, and loads it into a destination.
+
+AWS Glue Crawlers automatically scan data stored in sources such as Amazon S3. They identify the schema and create or update table definitions in the AWS Glue Data Catalog.
+
+The AWS Glue Data Catalog is a centralized metadata repository. It stores information about databases, tables, columns, and data locations. Services such as Amazon Athena and AWS Glue jobs can use this catalog.
+
+AWS Glue Jobs are used to execute data transformation logic. They can run Python Shell jobs or Apache Spark-based ETL jobs. Spark jobs are useful when processing large datasets.
+
+AWS Glue Job Bookmarks help maintain information about previously processed data. They can help prevent reprocessing the same source data during supported incremental processing workflows.
+
+AWS Glue supports multiple data sources including Amazon S3, Amazon RDS, JDBC databases, and other supported data stores.
+
+AWS Glue integrates with Amazon CloudWatch for logging and monitoring. Developers can inspect job logs, execution details, and errors to troubleshoot failed jobs.
+
+A common AWS Glue pipeline starts with data arriving in Amazon S3. A crawler discovers the schema and updates the Data Catalog. A Glue job reads the source data, applies transformations, and writes the processed data to a target location.
+
+AWS Glue is useful for building scalable data integration pipelines without managing the underlying server infrastructure.

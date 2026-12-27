@@ -1,0 +1,33 @@
+# Apache Spark
+
+Apache Spark is a distributed data processing engine designed for processing large volumes of data across multiple machines.
+
+Spark supports batch processing, stream processing, SQL queries, machine learning, and graph processing.
+
+A Spark application consists of a driver and executors. The driver coordinates the application and creates execution plans. Executors run tasks and process data across the cluster.
+
+Spark uses Resilient Distributed Datasets (RDDs) and higher-level abstractions such as DataFrames and Datasets to represent distributed data.
+
+A DataFrame is a distributed collection of data organized into named columns. It provides APIs for performing transformations such as select, filter, groupBy, join, and aggregation.
+
+Spark transformations are lazy. This means Spark does not immediately execute transformations such as filter and select. Instead, it builds a logical execution plan.
+
+Actions such as count, collect, show, and write trigger execution of the Spark job.
+
+Spark partitions divide distributed datasets into smaller logical pieces. Each partition can be processed independently by an executor task.
+
+Partitioning is important for parallel processing and performance optimization. An inappropriate number of partitions can cause inefficient resource utilization.
+
+A shuffle occurs when Spark redistributes data across partitions. Operations such as groupBy, distinct, and certain joins can trigger shuffles.
+
+Shuffles are expensive because they may involve network communication, disk I/O, and serialization.
+
+Broadcast joins can improve performance when one dataset is small enough to be sent to all executors. This can avoid shuffling the larger dataset during certain joins.
+
+Spark caching stores intermediate data so that it can be reused without recomputing the same transformations.
+
+Adaptive Query Execution allows Spark to optimize query execution using runtime statistics. It can help improve partition sizes and join strategies.
+
+Spark applications can be monitored using the Spark UI. It provides information about jobs, stages, tasks, executors, and memory usage.
+
+Apache Spark is widely used for large-scale ETL, analytics, and data engineering workloads.
